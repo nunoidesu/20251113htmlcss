@@ -1,0 +1,190 @@
+body{
+    margin: 0;
+}
+
+.header{
+    background-color: #dadada;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 68px;
+    font-size: 40px;
+}
+
+.bar{
+    width: 550px;
+    height: 54px;
+    margin-left: 158px;
+}
+
+.headui{
+    display: flex;
+    margin: 0 25px 0 25px;
+    list-style: none;
+}
+
+.licent{
+    margin: 0 50px 0 50px;
+}
+
+.cate_1{
+    text-align: center;
+    width: 100%;
+}
+
+.cate_1 ul{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    gap: 20px;
+}
+
+.cate_1 li{
+    margin: 0;
+}
+
+.mainvis{
+    display: flex;
+    justify-content: center;
+    height: auto;
+}
+
+.cate2{
+    display: flex;
+    justify-content: center;
+}
+
+.cate2 li{
+    list-style: none;
+    margin: 50px 47.5px 0px 47.5px;
+}
+
+/* --- フッター全体のスタイル --- */
+.site-footer {
+    background-color: #f5f5f5; /* 背景色（画像に寄せた薄いグレー） */
+    padding: 40px 20px;       /* フッター内の余白（上下左右） */
+    border-top: 1px solid #e0e0e0; /* フッター上部の境界線 */
+    font-family: sans-serif;  /* フォントを指定（任意） */
+    color: #333;               /* 基本の文字色 */
+}
+
+/* --- フッターコンテナ（3カラムをまとめるラッパー） --- */
+.footer-container {
+    display: flex;             /* これで横並びのカラムレイアウトを実現 */
+    justify-content: space-between; /* カラムを均等に配置 */
+    max-width: 1200px;         /* フッターの最大幅 */
+    margin: 0 auto;            /* 中央寄せ */
+}
+
+/* --- 各カラム共通のスタイル --- */
+.footer-column {
+    flex: 1;                     /* 3つのカラムが均等な幅を持つように */
+    padding: 0 25px;             /* カラム間の余白 */
+    border-right: 1px solid #dcdcdc; /* カラム間の縦の境界線 */
+    text-align: center;
+}
+
+.footer-column:last-child {
+    border-right: none; /* 最後のカラムには右の境界線は不要 */
+}
+
+/* --- カラム内の見出し --- */
+.footer-column h3 {
+    font-size: 1.1rem;      /* 見出しのサイズ */
+    font-weight: bold;    /* 太字 */
+    margin-top: 0;        /* 上の余白をリセット */
+    margin-bottom: 20px;  /* 見出しと内容の間の余白 */
+}
+
+/* --- カラム内のテキスト --- */
+.footer-column p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin: 15px 0;
+}
+
+/* --- [カラム1] お問い合わせボタン --- */
+.contact-button {
+    display: inline-flex; /* アイコンとテキストを横並びにする */
+    align-items: center;  /* 上下中央揃え */
+    background-color: #fff;
+    border: 1px solid #ccc;
+    padding: 12px 20px;
+    border-radius: 5px;
+    text-decoration: none; /* リンクの下線を消す */
+    color: #333;
+    font-size: 0.9rem;
+    transition: background-color 0.3s;
+}
+
+.contact-button:hover {
+    background-color: #f9f9f9;
+}
+
+.contact-button i {
+    margin-right: 10px; /* アイコンとテキストの間の余白 */
+    font-size: 1.2rem;
+}
+
+/* --- [カラム1] ボタン下の小さいテキスト --- */
+.small-text {
+    font-size: 0.8rem;
+    color: #666;
+    line-height: 1.5;
+}
+
+/* --- [カラム2, 3] リンクのリスト --- */
+.footer-column ul {
+    list-style: none; /* リストの・を消す */
+    padding: 0;
+    margin: 0;
+}
+
+.footer-column li {
+    margin-bottom: 12px; /* 各リンク間の余白 */
+}
+
+.footer-column ul a {
+    text-decoration: none;
+    color: #333;
+    font-size: 0.9rem;
+}
+
+.footer-column ul a:hover {
+    text-decoration: underline; /* ホバー時に下線を表示 */
+}
+
+/* --- [カラム3] SNSアイコン --- */
+.social-icons {
+    display: flex;       /* アイコンを横並びに */
+    margin-top: 25px;    /* 上のリストとの余白 */
+    justify-content: center;
+}
+
+.social-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;         /* 円の幅 */
+    height: 40px;        /* 円の高さ */
+    background-color: #ccc; /* 画像のプレースホルダーに合わせたグレー */
+    border-radius: 50%;  /* これで正円になります */
+    margin-right: 10px;  /* アイコン間の余白 */
+    color: #fff;         /* アイコンの色（Font Awesome用） */
+    text-decoration: none;
+    font-size: 1.2rem;
+}
+
+.social-icon:hover {
+    opacity: 0.8;
+}
